@@ -12,14 +12,17 @@
 </head>
 <body>
     <h1>Privacy Policy for CG Responder</h1>
-    <p>Last updated: 8 August 2026</p>
+    <p>Last updated: 20 September 2026</p>
     <p>CG Responder is developed and maintained by an individual developer. This privacy policy explains how the app handles your data.</p>
 
     <h2>Data Collection</h2>
-    <p>CG Responder does not collect, store, or transmit any personal data outside of your device. No analytics, no tracking, and no third-party SDKs are included in the app.</p>
+    <p>CG Responder does not collect, store, or transmit any personal data to external servers or third parties. No analytics, no tracking, and no third-party SDKs are included in the app.</p>
 
     <h2>SMS Access</h2>
-    <p>CG Responder requires permission to read SMS messages in order to detect attendance requests sent by HM Coastguard. SMS messages are processed locally on your device only. No message content is ever transmitted externally.</p>
+    <p>CG Responder requires permission to receive and read SMS messages in order to detect official HM Coastguard Alert and Tasking attendance requests. Incoming SMS messages are processed locally on your device only. Outgoing SMS response codes are sent directly to HM Coastguard via your mobile network. No SMS data is shared with or transmitted to any third-party servers or services.</p>
+
+    <h2>Sharing</h2>
+    <p>CG Responder includes an optional share feature that allows you to share incident details, updates and summaries with your team. When you use this feature, the raw content of HMCG messages is shared via Android's standard share sheet to whichever app you choose (such as WhatsApp or Signal). This sharing is entirely user-initiated and controlled. CG Responder does not transmit this data itself.</p>
 
     <h2>Incident Data</h2>
     <p>Incident information parsed from HMCG SMS messages is stored locally in a database on your device. This data never leaves your device and is not shared with any third party.</p>
@@ -27,8 +30,19 @@
     <h2>Emergency Contacts</h2>
     <p>If you choose to configure emergency contacts, the app will send an SMS on your behalf when you respond to an incident. This is sent directly from your device using your own mobile network. No contact details are transmitted to any external server.</p>
 
+    <h2>Permissions</h2>
+    <p>CG Responder requests the following permissions:</p>
+    <ul>
+        <li><strong>Receive SMS, Read SMS, Send SMS</strong> — to detect and respond to official HMCG Alert and Tasking messages</li>
+        <li><strong>Notifications</strong> — to alert you to incoming attendance requests</li>
+        <li><strong>Display over other apps</strong> — to show the alert screen when the phone is in use</li>
+        <li><strong>Full screen intent</strong> — to display the alert screen over the lock screen</li>
+        <li><strong>Battery optimisation exemption</strong> — to ensure alerts are received reliably without being delayed by battery saving</li>
+    </ul>
+    <p>All permissions are explained in the app before being requested. No permission data is transmitted externally.</p>
+
     <h2>Notifications</h2>
-    <p>CG Responder uses local notifications to alert you to incoming attendance requests. No notification data is sent to external servers.</p>
+    <p>CG Responder uses local notifications to alert you to incoming attendance requests, updates and stand down messages. No notification data is sent to external servers.</p>
 
     <h2>Changes to This Policy</h2>
     <p>This privacy policy may be updated from time to time. Any changes will be reflected on this page with an updated date.</p>
